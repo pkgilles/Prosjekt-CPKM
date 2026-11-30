@@ -5,7 +5,8 @@
   "customizations": {
     "codespaces": {
       "openFiles": [
-        "Prosjekt_CPKM.py"
+        "Prosjekt_CPKM.py",
+        "README.md"
       ]
     },
     "vscode": {

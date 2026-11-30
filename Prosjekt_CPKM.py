@@ -74,7 +74,14 @@ filtered_data = data[data['Stjerner'].isin(stjernevalg)]
 stjernefarger = {1: "#cd7f32", 2: "#c0c0c0", 3: "#ffd700"}
 
 # Kart med mørkt tema
-m = folium.Map(location=[50, 15], zoom_start=4, tiles="CartoDB dark_matter")
+# (CARTO krev no API-nøkkel; Esri Dark Gray Canvas fungerer utan nøkkel)
+m = folium.Map(location=[50, 15], zoom_start=4, tiles=None)
+folium.TileLayer(
+    tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    attr="Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ",
+    name="Esri Dark Gray",
+    max_zoom=16,
+).add_to(m)
 
 for idx, row in filtered_data.iterrows():
     popup_content = f"""

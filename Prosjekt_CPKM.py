@@ -8,6 +8,8 @@ st.set_page_config(page_title="Michelin-reisa", page_icon="⭐", layout="wide")
 
 # Restaurantdata
 # Breddegrad = latitude, Lengdegrad = longitude
+# 'Stjerner' = stjerner restauranten har no. 'Sum stjerner' blir lagt inn manuelt
+# (stjerner ved kvart besøk summert), fordi stjernetalet kan ha endra seg mellom besøka.
 restaurants = [
     {'Restaurant': 'Maaemo', 'Stjerner': 3, 'Breddegrad': 59.907647183418746, 'Lengdegrad': 10.75813998319409, 'Besøk': 2, 'Sum stjerner': 6},
     {'Restaurant': 'Renaa', 'Stjerner': 2, 'Breddegrad': 58.97396191894673, 'Lengdegrad': 5.731084322652034, 'Besøk': 1, 'Sum stjerner': 2},

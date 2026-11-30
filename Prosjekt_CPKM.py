@@ -48,6 +48,10 @@ restaurants = [
     {'Restaurant': 'Restaurant 212', 'Stjerner': 2, 'Breddegrad': 52.365882, 'Lengdegrad': 4.900279, 'Besøk': 1, 'Sum stjerner': 2},
     {'Restaurant': "À L'aise", 'Stjerner': 1, 'Breddegrad': 59.929166, 'Lengdegrad': 10.709721, 'Besøk': 1, 'Sum stjerner': 1},
     {'Restaurant': 'La Scène', 'Stjerner': 2, 'Breddegrad': 48.872063, 'Lengdegrad': 2.314564, 'Besøk': 1, 'Sum stjerner': 2},
+    {'Restaurant': 'Restaurant Paul Bocuse', 'Stjerner': 2, 'Breddegrad': 45.8156743, 'Lengdegrad': 4.8474146, 'Besøk': 1, 'Sum stjerner': 2},
+    {'Restaurant': 'AM par Alexandre Mazzia', 'Stjerner': 3, 'Breddegrad': 43.2700544, 'Lengdegrad': 5.3862672, 'Besøk': 1, 'Sum stjerner': 3},
+    {'Restaurant': 'Flaveur', 'Stjerner': 2, 'Breddegrad': 43.7012793, 'Lengdegrad': 7.2717767, 'Besøk': 1, 'Sum stjerner': 2},
+    {'Restaurant': 'Il Pagliaccio', 'Stjerner': 2, 'Breddegrad': 41.897889, 'Lengdegrad': 12.4674252, 'Besøk': 1, 'Sum stjerner': 2},
 ]
 
 data = pd.DataFrame(restaurants)

@@ -110,7 +110,9 @@ else:
         name="Mørkt kart (Esri)",
         max_zoom=16,
     ).add_to(m)
-    folium.TileLayer("OpenStreetMap", name="Standardkart (OpenStreetMap)").add_to(m)
+    folium.TileLayer(
+        "OpenStreetMap", name="Standardkart (OpenStreetMap)", show=False
+    ).add_to(m)
 
     # Samlar tette markørar (t.d. i Oslo) til ei gruppe som opnar seg ved zooming
     gruppe = MarkerCluster(name="Restaurantar", options={"maxClusterRadius": 45}).add_to(m)
